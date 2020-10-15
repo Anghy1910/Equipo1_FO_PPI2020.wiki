@@ -101,4 +101,9 @@
   <td>Equipo PPI</td>
   <td>Se añade la validación #2 con usuarios acerca del prototipo y se añaden imágenes del flujo de tareas</td>
 </tr>
+<tr>
+  <td>20/09/2020</td>
+  <td>Equipo PPI</td>
+  <td>Se añade el link del documento del modelo entidad relacion de la base de datos</td>
+</tr>
 </table>
