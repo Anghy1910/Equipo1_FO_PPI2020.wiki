@@ -286,3 +286,109 @@ https://app.lucidchart.com/invitations/accept/41121f91-8789-4d43-921d-85fcb568d1
 </tr>
 </table>
 
+<table>
+<tr>
+  <td><b>Nombre:</b></td>
+  <td>Emoción diaria</td>
+</tr>
+<tr>
+  <td><b>Objetivo</b></td>
+  <td>El usuario selecciona una emoción predominante en su estado animico cada dia</td>
+</tr>
+
+<tr>
+  <td><strong><b>Método</b></strong></td>
+  <td><strong><b>Url</b></strong></td>
+  <td><strong><b>Parámetros</b></strong></td>
+  <td><strong><b>Datos</b></strong></td>
+</tr>
+
+<tr>
+  <td><p>POST</p>
+</td>
+  <td><p>/emociondeldia</p>
+</td>
+  <td><p>{
+“respuesta”: int,
+“tipo”: string
+}
+</p>
+</td>
+  <td><p>{
+    "status": 200,
+}
+</p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+  <td><b>Nombre:</b></td>
+  <td>Temporizador</td>
+</tr>
+<tr>
+  <td><b>Objetivo</b></td>
+  <td>El usuario selecciona un tiempo de trabajo y un tiempo de pausa Activia para concentrarse y a la vez tener pequeños descansos</td>
+</tr>
+
+<tr>
+  <td><strong><b>Método</b></strong></td>
+  <td><strong><b>Url</b></strong></td>
+  <td><strong><b>Parámetros</b></strong></td>
+  <td><strong><b>Datos</b></strong></td>
+</tr>
+
+<tr>
+  <td><p>POST</p>
+</td>
+  <td><p>/temporizador</p>
+</td>
+  <td><p>{
+“tiempopuesto”: time
+}
+</p>
+</td>
+  <td><p>{
+    "status": 200 o 100
+}
+</p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+  <td><b>Nombre:</b></td>
+  <td>Música</td>
+</tr>
+<tr>
+  <td><b>Objetivo</b></td>
+  <td>El usuario seleccionara una canción y la escuchara, la pausara o pondrá otra canción </td>
+</tr>
+
+<tr>
+  <td><strong><b>Método</b></strong></td>
+  <td><strong><b>Url</b></strong></td>
+  <td><strong><b>Parámetros</b></strong></td>
+  <td><strong><b>Datos</b></strong></td>
+</tr>
+
+<tr>
+  <td><p>GET</p>
+</td>
+  <td><p>/musica</p>
+</td>
+  <td><p>{
+"canción”: string
+}
+</p>
+</td>
+  <td><p>{
+    "status": 200
+}
+</p>
+</td>
+</tr>
+</table>
+
