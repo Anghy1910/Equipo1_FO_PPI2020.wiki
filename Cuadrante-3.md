@@ -160,25 +160,6 @@ https://app.lucidchart.com/invitations/accept/41121f91-8789-4d43-921d-85fcb568d1
 </td>
 </tr>
 <tr>
-  <td><p>GET</p>
-</td>
-  <td><p>/perfil</p>
-</td>
-  <td><p>{
-“nombreusuario”: string,
-“correo”: string,
-“contraseña”: string,
-“fotoperfil”: tinytext
-}
-</p>
-</td>
-  <td><p>{
-  "status": 200
-}
-</p>
-</td>
-</tr>
-<tr>
   <td><p>DELETE</p>
 </td>
   <td><p>/perfil</p>
