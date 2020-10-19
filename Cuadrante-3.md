@@ -216,3 +216,73 @@ https://app.lucidchart.com/invitations/accept/41121f91-8789-4d43-921d-85fcb568d1
 </tr>
 </table>
 
+<table>
+<tr>
+  <td><b>Nombre:</b></td>
+  <td>UsuarioAdmin</td>
+</tr>
+<tr>
+  <td><b>Objetivo</b></td>
+  <td>El usuario admin podrá subir actividades o música </td>
+</tr>
+
+<tr>
+  <td><strong><b>Método</b></strong></td>
+  <td><strong><b>Url</b></strong></td>
+  <td><strong><b>Parámetros</b></strong></td>
+  <td><strong><b>Datos</b></strong></td>
+</tr>
+
+<tr>
+  <td><p>PATCH</p>
+</td>
+  <td><p>/subiractividadomusica</p>
+</td>
+  <td><p>{
+“archivo”: ,
+“tipo”: string
+}
+</p>
+</td>
+  <td><p>{
+  "status": 200
+}
+</p>
+</td>
+</tr>
+<tr>
+  <td><p>POST </p>
+</td>
+  <td><p>/subiractividadomusica</p>
+</td>
+  <td><p>{
+“archivo”: ,
+“tipo”: string
+}
+</p>
+</td>
+  <td><p>{
+  "status": 200
+}
+</p>
+</td>
+</tr>
+<tr>
+  <td><p>DELETE</p>
+</td>
+  <td><p>/subiractividadomusica</p>
+</td>
+  <td><p>{
+“archivo”: ,
+“tipo”: string
+}
+</p>
+</td>
+  <td><p>{
+  "status": 200
+}
+</p>
+</td>
+</tr>
+</table>
+
