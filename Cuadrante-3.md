@@ -11,6 +11,45 @@ https://app.lucidchart.com/invitations/accept/41121f91-8789-4d43-921d-85fcb568d1
 <table>
 <tr>
   <td><b>Nombre:</b></td>
+  <td>Iniciar sesión</td>
+</tr>
+<tr>
+  <td><b>Objetivo</b></td>
+  <td>El usuario ingresa usuario y contraseña para poder autenticarse y acceder a las funcionalidades de la aplicación</td>
+</tr>
+
+<tr>
+  <td><strong><b>Método</b></strong></td>
+  <td><strong><b>Url</b></strong></td>
+  <td><strong><b>Parámetros</b></strong></td>
+  <td><strong><b>Datos</b></strong></td>
+</tr>
+
+<tr>
+  <td><p>POST</p>
+</td>
+  <td><p>/iniciodesesion</p>
+</td>
+  <td><p>{
+"usuario" : string,
+"password" : string
+}
+</p>
+</td>
+  <td><p>{
+    "auth": boolean,
+    "status": 200,
+    "token": string
+}
+</p>
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+  <td><b>Nombre:</b></td>
   <td>Registrarse</td>
 </tr>
 <tr>
