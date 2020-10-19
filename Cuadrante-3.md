@@ -17,7 +17,7 @@ https://app.lucidchart.com/invitations/accept/41121f91-8789-4d43-921d-85fcb568d1
   <td><b>Objetivo</b></td>
   <td>El usuario ingresa usuario y contraseña para poder autenticarse y acceder a las funcionalidades de la aplicación</td>
 </tr>
-<table>
+
 <tr>
   <td><strong><b>Método</b></strong></td>
   <td><strong><b>Url</b></strong></td>
@@ -44,7 +44,6 @@ https://app.lucidchart.com/invitations/accept/41121f91-8789-4d43-921d-85fcb568d1
 </p>
 </td>
 </tr>
-</table>
 
 </table>
 
