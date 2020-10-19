@@ -14,37 +14,38 @@ https://app.lucidchart.com/invitations/accept/41121f91-8789-4d43-921d-85fcb568d1
   <td>Iniciar sesión</td>
 </tr>
 <tr>
-  <td><b>Función</b></td>
-  <td>Usuario</td>
+  <td><b>Objetivo</b></td>
+  <td>El usuario ingresa usuario y contraseña para poder autenticarse y acceder a las funcionalidades de la aplicación</td>
 </tr>
+<table>
 <tr>
-  <td><b>Relevancia</b></td>
-  <td>Alta</td>
+  <td><strong><b>Método</b></strong></td>
+  <td><strong><b>Url</b></strong></td>
+  <td><strong><b>Parámetros</b></strong></td>
+  <td><strong><b>Datos</b></strong></td>
 </tr>
+
 <tr>
-  <td><b>Rol en el sistema</b></td>
-  <td>Usuario registrado</td>
+  <td><p>POST</p>
+</td>
+  <td><p>/iniciodesesion</p>
+</td>
+  <td><p>{
+"usuario" : string,
+"password" : string
+}
+</p>
+</td>
+  <td><p>{
+    "auth": boolean,
+    "status": 200,
+    "token": string
+}
+</p>
+</td>
 </tr>
-<tr>
-  <td><b>Contacto</b></td>
-  <td>Correo ingresado por el usuario</td>
-</tr>
-<tr>
-  <td><b>Responsabilidades</b></td>
-  <td>Hacer un uso adecuado de la aplicación web. </td>
-</tr>
-<tr>
-  <td><b>Conocimientos</b></td>
-  <td>El interesado tiene la capacidad de utilizar plataformas web</td>
-</tr>
-<tr>
-  <td><b>Disponibilidad</b></td>
-  <td>Dependiente del usuario</td>
-</tr>
-<tr>
-  <td><b>Objetivos</b></td>
-  <td>Mejorar su capacidad de controlar las emociones para tener una mejor convivencia con las personas.</td>
-</tr>
+</table>
+
 </table>
 
 
