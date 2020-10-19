@@ -106,4 +106,14 @@
   <td>Equipo PPI</td>
   <td>Se añade el link del documento del modelo entidad relacion de la base de datos</td>
 </tr>
+<tr>
+  <td>15/10/2020</td>
+  <td>Equipo PPI</td>
+  <td>Se añade el link del video de la socializacion del frontend</td>
+</tr>
+<tr>
+  <td>19/10/2020</td>
+  <td>Equipo PPI</td>
+  <td>Se añaden los servicios del backend</td>
+</tr>
 </table>
