@@ -11,11 +11,11 @@ https://app.lucidchart.com/invitations/accept/41121f91-8789-4d43-921d-85fcb568d1
 <table>
 <tr>
   <td><b>Nombre:</b></td>
-  <td>Iniciar sesión</td>
+  <td>Registrarse</td>
 </tr>
 <tr>
   <td><b>Objetivo</b></td>
-  <td>El usuario ingresa usuario y contraseña para poder autenticarse y acceder a las funcionalidades de la aplicación</td>
+  <td>El usuario ingresará usuario, correo, nombre y su contraseña para registrarse y luego hará una encuesta para conocer su grado de inteligencia emocional</td>
 </tr>
 
 <tr>
@@ -28,23 +28,42 @@ https://app.lucidchart.com/invitations/accept/41121f91-8789-4d43-921d-85fcb568d1
 <tr>
   <td><p>POST</p>
 </td>
-  <td><p>/iniciodesesion</p>
+  <td><p>/registro</p>
 </td>
   <td><p>{
-"usuario" : string,
-"password" : string
+“usuario”: string,
+“correo”: string,
+“nombre”:string,
+“password”: string
 }
 </p>
 </td>
   <td><p>{
-    "auth": boolean,
-    "status": 200,
-    "token": string
+ "auth": boolean,
+  "status": 200,
+  "token": string
 }
 </p>
 </td>
 </tr>
-
+<tr>
+  <td><p>POST</p>
+</td>
+  <td><p>/encuesta</p>
+</td>
+  <td><p>{
+“correo”: string,
+“respuestas”: int
+}
+</p>
+</td>
+  <td><p>{
+ "auth": boolean,
+  "status": 200
+}
+</p>
+</td>
+</tr>
 </table>
 
 
