@@ -46,7 +46,6 @@ https://app.lucidchart.com/invitations/accept/41121f91-8789-4d43-921d-85fcb568d1
 </tr>
 </table>
 
-
 <table>
 <tr>
   <td><b>Nombre:</b></td>
@@ -105,4 +104,134 @@ https://app.lucidchart.com/invitations/accept/41121f91-8789-4d43-921d-85fcb568d1
 </tr>
 </table>
 
+<table>
+<tr>
+  <td><b>Nombre:</b></td>
+  <td>Perfil</td>
+</tr>
+<tr>
+  <td><b>Objetivo</b></td>
+  <td>El usuario ingresa a su perfil y puede actualizar sus datos y cambiar su foto de perfil. Además, puede eliminar su cuenta</td>
+</tr>
+
+<tr>
+  <td><strong><b>Método</b></strong></td>
+  <td><strong><b>Url</b></strong></td>
+  <td><strong><b>Parámetros</b></strong></td>
+  <td><strong><b>Datos</b></strong></td>
+</tr>
+
+<tr>
+  <td><p>PATCH</p>
+</td>
+  <td><p>/registro</p>
+</td>
+  <td><p>{
+“nombreusuario”: string,
+“correo”: string,
+“contraseña”: string,
+“fotoperfil”: tinytext
+}
+</p>
+</td>
+  <td><p>{
+  "status": 200
+}
+</p>
+</td>
+</tr>
+<tr>
+  <td><p>GET</p>
+</td>
+  <td><p>/perfil</p>
+</td>
+  <td><p>{
+“nombreusuario”: string,
+“correo”: string,
+“contraseña”: string,
+“fotoperfil”: tinytext
+}
+</p>
+</td>
+  <td><p>{
+  "status": 200
+}
+</p>
+</td>
+</tr>
+<tr>
+  <td><p>GET</p>
+</td>
+  <td><p>/perfil</p>
+</td>
+  <td><p>{
+“nombreusuario”: string,
+“correo”: string,
+“contraseña”: string,
+“fotoperfil”: tinytext
+}
+</p>
+</td>
+  <td><p>{
+  "status": 200
+}
+</p>
+</td>
+</tr>
+<tr>
+  <td><p>DELETE</p>
+</td>
+  <td><p>/perfil</p>
+</td>
+  <td><p>{
+“nombreusuario”: string,
+“correo”: string,
+“contraseña”: string,
+“fotoperfil”: tinytext,
+“progreso”: string,
+}
+</p>
+</td>
+  <td><p>{
+  "status": 200
+}
+</p>
+</td>
+</tr>
+<tr>
+  <td><p>PUT</p>
+</td>
+  <td><p>/perfil/progreso</p>
+</td>
+  <td><p>{
+“tipoemocion”: string,
+“tipoactividad”: string
+}
+</p>
+</td>
+  <td><p>{
+  "status": 200
+}
+</p>
+</td>
+</tr>
+</tr>
+<tr>
+  <td><p>GET</p>
+</td>
+  <td><p>/perfil/progreso</p>
+</td>
+  <td><p>{
+“tipoemocion”: string,
+“tipoactividad”: string
+}
+</p>
+</td>
+  <td><p>{
+  "status": 200
+}
+</p>
+</td>
+</tr>
+</table>
 
