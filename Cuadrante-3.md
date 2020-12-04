@@ -94,8 +94,7 @@ https://app.lucidchart.com/lucidchart/invitations/accept/edf9330b-cc04-4c7e-b4b9
   <td><p>/encuesta</p>
 </td>
   <td><p>{
-“correo”: string,
-“respuestas”: int
+“Puntaje": "int"
 }
 </p>
 </td>
@@ -115,7 +114,7 @@ https://app.lucidchart.com/lucidchart/invitations/accept/edf9330b-cc04-4c7e-b4b9
 </tr>
 <tr>
   <td><b>Objetivo</b></td>
-  <td>El usuario ingresa a su perfil y puede actualizar sus datos y cambiar su foto de perfil. Además, puede eliminar su cuenta</td>
+  <td>El usuario ingresa a su perfil y puede visualizar sus datos y eliminar su cuenta</td>
 </tr>
 
 <tr>
@@ -126,24 +125,7 @@ https://app.lucidchart.com/lucidchart/invitations/accept/edf9330b-cc04-4c7e-b4b9
 </tr>
 
 <tr>
-  <td><p>PATCH</p>
-</td>
-  <td><p>/registro</p>
-</td>
-  <td><p>{
-“nombreusuario”: string,
-“correo”: string,
-“contraseña”: string,
-“fotoperfil”: tinytext
-}
-</p>
-</td>
-  <td><p>{
-  "status": 200
-}
-</p>
-</td>
-</tr>
+  </tr>
 <tr>
   <td><p>GET</p>
 </td>
@@ -259,11 +241,11 @@ https://app.lucidchart.com/lucidchart/invitations/accept/edf9330b-cc04-4c7e-b4b9
 <table>
 <tr>
   <td><b>Nombre:</b></td>
-  <td>Temporizador</td>
+  <td>Actividad: Escribe sobre tus emociones</td>
 </tr>
 <tr>
   <td><b>Objetivo</b></td>
-  <td>El usuario selecciona un tiempo de trabajo y un tiempo de pausa Activia para concentrarse y a la vez tener pequeños descansos</td>
+  <td>El usuario escribe un tipo diario donde aprende a expresar sus emociones y puede identificar las anteriores</td>
 </tr>
 
 <tr>
@@ -276,53 +258,19 @@ https://app.lucidchart.com/lucidchart/invitations/accept/edf9330b-cc04-4c7e-b4b9
 <tr>
   <td><p>POST</p>
 </td>
-  <td><p>/temporizador</p>
+  <td><p>/diario</p>
 </td>
   <td><p>{
-“tiempopuesto”: time
+“titulo”: string,
+“contenido”: string,
+"fecha": varchar,
 }
 </p>
 </td>
   <td><p>{
-    "status": 200 o 100
-}
-</p>
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-  <td><b>Nombre:</b></td>
-  <td>Música</td>
-</tr>
-<tr>
-  <td><b>Objetivo</b></td>
-  <td>El usuario seleccionara una canción y la escuchara, la pausara o pondrá otra canción </td>
-</tr>
-
-<tr>
-  <td><strong><b>Método</b></strong></td>
-  <td><strong><b>Url</b></strong></td>
-  <td><strong><b>Parámetros</b></strong></td>
-  <td><strong><b>Datos</b></strong></td>
-</tr>
-
-<tr>
-  <td><p>GET</p>
-</td>
-  <td><p>/musica</p>
-</td>
-  <td><p>{
-"canción”: string
-}
-</p>
-</td>
-  <td><p>{
-    "status": 200
+    "status": 200,
 }
 </p>
 </td>
 </tr>
 </table>
-
